@@ -1,0 +1,4 @@
+<p>Los juegos favoritos de {{ name }}</p>
+@for (j of juegos; track j.id){
+    <li (click)="fav(j.nombre)">{{j.nombre}}</li>
+}

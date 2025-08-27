@@ -1,0 +1,15 @@
+<div>
+@if (Logeado) {
+    <h1>Bienvenido {{ name }}!</h1>
+    <img (click)="saludar()" src="https://github.com/Doritos0.png">
+}@else{
+    <h1>Iniciar Sesión</h1>
+    <button (click)="Logeado = true">Inicia Sesión</button>
+}
+<app-juegos (AgregarFavorito)="ObtenerFavorito($event)"
+name = "{{ name }}" ></app-juegos>
+
+@if (favorito !== ''){
+    <p>Tu juego favorito es {{ favorito }}
+}
+</div>
